@@ -92,6 +92,7 @@ Audittrails
 Auditübersicht
 auskunftsf├ñhig
 auskunftsfähig
+Auslastungsdiagramme
 Authentifikator
 author
 authors
@@ -615,6 +616,7 @@ Milestone
 Milestones
 mini
 minuses
+Mitarbeitendentabellen
 misuse
 MMTTJJJJ
 Modules
