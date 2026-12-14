@@ -945,6 +945,7 @@ technologies
 technology
 Teilausgef├╝llter
 Teilausgefüllter
+Teilnahmeeinstellungen
 Teilnahmestatus
 Teilnahmezertifikat
 Teilnahmezertifikate
