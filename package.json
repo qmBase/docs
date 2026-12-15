@@ -46,7 +46,7 @@
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
     "@playwright/test": "^1.66.0",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "cspell": "^10.7.0",
     "handlebars": "^4.7.10",
