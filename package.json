@@ -55,7 +55,7 @@
     "openai": "^7.74.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxlint-tsgolint": "^7.1.2000",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   },
